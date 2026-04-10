@@ -31,12 +31,13 @@
                 </div>
                 <div class="menu-section">
                     <h2>Nhân sự</h2>
-                    <a class="menu-link">Nhân viên</a>
-                    <a class="menu-link">Lịch ca</a>
+                    <a href="{{ url('/admin/personnel') }}" class="menu-link">Nhân viên</a>
+                    <a href="{{ url('/admin/schedule') }}" class="menu-link">Lịch ca</a>
                 </div>
                 <div class="menu-section">
                     <h2>Kinh doanh</h2>
                     <a class="menu-link">Báo cáo</a>
+                    <a class="menu-link">Khuyến mãi</a>
                     <a class="menu-link">Khách hàng</a>
                 </div>
             </nav>

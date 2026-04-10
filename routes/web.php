@@ -18,6 +18,14 @@ Route::get('/admin/inventory', function () {
     return view('admin.inventory');
 });
 
+Route::get('/admin/personnel', function () {
+    return view('admin.personnel');
+});
+
+Route::get('/admin/schedule', function () {
+    return view('admin.schedule');
+});
+
 Route::get('/admin/tables', function () {
     return view('admin.tables');
 });
