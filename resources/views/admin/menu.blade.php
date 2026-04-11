@@ -62,11 +62,11 @@
 
             <section class="menu-header">
                 <div class="category-tabs">
-                    <button class="tab active">Tất cả món <span>38</span></button>
-                    <button class="tab">Cafe <span>8</span></button>
-                    <button class="tab">Trà - Nước ép <span>10</span></button>
-                    <button class="tab">Bánh ngọt <span>8</span></button>
-                    <button class="tab">Món chính <span>12</span></button>
+                    <button class="tab active">Tất cả món<span>38</span></button>
+                    <button class="tab"><a href="{{ route('menu.filter', 1) }}">Trà sữa</a><span>10</span></button>
+                    <button class="tab"><a href="{{ route('menu.filter', 2) }}">Cà Phê</a><span>10</span></button>
+                    <button class="tab"><a href="{{ route('menu.filter', 3) }}">Bánh ngọt</a><span>8</span></button>
+                    <button class="tab"><a href="{{ route('menu.filter', 4) }}">Món chính</a><span>12</span></button>
                 </div>
 
                 <div class="control-row">

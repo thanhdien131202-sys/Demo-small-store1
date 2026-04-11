@@ -13,4 +13,14 @@ class MenuController extends Controller
 
      return view('admin.menu', compact('menus'));
     }
+    public function filter($category_id = null)
+        {
+            if ($category_id) {
+                $menus = Menu::where('category_id', $category_id)->get();
+            } else {
+                $menus = Menu::all();
+            }
+
+            return view('admin.menu', compact('menus'));
+        }
 }
