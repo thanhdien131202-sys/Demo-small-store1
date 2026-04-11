@@ -26,11 +26,19 @@ Dự án này bao gồm giao diện admin với các trang:
 - Thực đơn: Quản lý món ăn
 - Kho nguyên liệu: Quản lý tồn kho
 - Danh sách bàn: Quản lý bàn và đơn hàng
+- Khuyến mãi: Quản lý chương trình, lọc trạng thái và xem hiệu suất doanh thu
 
 ### Tính năng
 - Nút "Làm mới" trên mỗi trang để cập nhật dữ liệu
 - Nút chuyển chế độ sáng/tối trên dashboard, áp dụng cho toàn bộ admin
 - Responsive design cho mobile và desktop
+- Khuyến mãi: tìm kiếm chiến dịch, lọc trạng thái, xem top chương trình và xuất báo cáo
+
+### Luồng hoạt động Khuyến mãi
+- Tạo chiến dịch mới: chọn loại ưu đãi, ngày bắt đầu/kết thúc và lưu chương trình.
+- Quản lý chiến dịch: tìm kiếm theo tên, lọc theo trạng thái và xem nhanh doanh thu.
+- Theo dõi hiệu suất: xem top chương trình khuyến mãi, lượt sử dụng và doanh thu thực tế.
+- Xuất báo cáo: xuất dữ liệu chương trình khuyến mãi để phân tích hoặc gửi cho quản lý.
 
 Xem chi tiết tại `admin/README.md`.
 

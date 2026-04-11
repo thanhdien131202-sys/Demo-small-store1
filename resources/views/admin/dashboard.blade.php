@@ -36,8 +36,8 @@
                 </div>
                 <div class="menu-section">
                     <h2>Kinh doanh</h2>
-                    <a class="menu-link">Báo cáo</a>
-                    <a class="menu-link">Khuyến mãi</a>
+                    <a href="{{ url('/admin/business') }}" class="menu-link">Báo cáo</a>
+                    <a href="{{ url('/admin/promotion') }}" class="menu-link">Khuyến mãi</a>
                     <a class="menu-link">Khách hàng</a>
                 </div>
             </nav>

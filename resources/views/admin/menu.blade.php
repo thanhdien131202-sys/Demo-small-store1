@@ -34,8 +34,8 @@
                 </div>
                 <div class="menu-section">
                     <h2>Kinh doanh</h2>
-                    <a class="menu-link">Báo cáo</a>
-                    <a class="menu-link">Khuyến mãi</a>
+                    <a href="{{ url('/admin/business') }}" class="menu-link">Báo cáo</a>
+                    <a href="{{ url('/admin/promotion') }}" class="menu-link">Khuyến mãi</a>
                     <a class="menu-link">Khách hàng</a>
                 </div>
             </nav>
@@ -82,13 +82,15 @@
             </section>
 
             <section class="item-grid">
+             @foreach ($menus as $menu)
                 <article class="item-card">
-                    <div class="item-image" style="background-image:url('https://images.unsplash.com/photo-1571091718767-18f2318d7a82?auto=format&fit=crop&w=900&q=80');"></div>
+                   <div class="item-image" 
+     style="background-image:url('https://source.unsplash.com/300x300/?{{ urlencode($menu->name) }}');">
+</div>
                     <div class="item-body">
-                        <p class="item-name">Cà phê sữa đá</p>
+                        <p class="item-name">{{ $menu->name }}</p>
                         <div class="item-meta">
-                            <span class="item-price">30,000</span>
-                            <span class="badge badge-category">Cafe</span>
+                            <span class="item-price">{{ number_format($menu->price, 0, ',', '.') }}₫</span>
                         </div>
                         <div class="item-tags">
                             <span class="badge badge-status">Đang bán</span>
@@ -96,111 +98,7 @@
                         </div>
                     </div>
                 </article>
-
-                <article class="item-card">
-                    <div class="item-image" style="background-image:url('https://images.unsplash.com/photo-1498804103079-a6351b050096?auto=format&fit=crop&w=900&q=80');"></div>
-                    <div class="item-body">
-                        <p class="item-name">Cà phê đen</p>
-                        <div class="item-meta">
-                            <span class="item-price">25,000</span>
-                            <span class="badge badge-category">Cafe</span>
-                        </div>
-                        <div class="item-tags">
-                            <span class="badge badge-status">Đang bán</span>
-                            <span class="item-note">Sữa</span>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="item-card">
-                    <div class="item-image" style="background-image:url('https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=900&q=80');"></div>
-                    <div class="item-body">
-                        <p class="item-name">Bạc xỉu</p>
-                        <div class="item-meta">
-                            <span class="item-price">32,000</span>
-                            <span class="badge badge-category">Cafe</span>
-                        </div>
-                        <div class="item-tags">
-                            <span class="badge badge-status sold-out">Tạm hết</span>
-                            <span class="item-note">Sữa</span>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="item-card">
-                    <div class="item-image" style="background-image:url('https://images.unsplash.com/photo-1506806732259-39c2d0268443?auto=format&fit=crop&w=900&q=80');"></div>
-                    <div class="item-body">
-                        <p class="item-name">Trà đào</p>
-                        <div class="item-meta">
-                            <span class="item-price">35,000</span>
-                            <span class="badge badge-category">Trà - Nước ép</span>
-                        </div>
-                        <div class="item-tags">
-                            <span class="badge badge-status">Đang bán</span>
-                            <span class="item-note">Sữa</span>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="item-card">
-                    <div class="item-image" style="background-image:url('https://images.unsplash.com/photo-1523986371872-9d3ba2e2f7a5?auto=format&fit=crop&w=900&q=80');"></div>
-                    <div class="item-body">
-                        <p class="item-name">Trà vải</p>
-                        <div class="item-meta">
-                            <span class="item-price">35,000</span>
-                            <span class="badge badge-category">Trà - Nước ép</span>
-                        </div>
-                        <div class="item-tags">
-                            <span class="badge badge-status">Đang bán</span>
-                            <span class="item-note">Sữa</span>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="item-card">
-                    <div class="item-image" style="background-image:url('https://images.unsplash.com/photo-1548365328-ec2b1c950dfc?auto=format&fit=crop&w=900&q=80');"></div>
-                    <div class="item-body">
-                        <p class="item-name">Bánh croissant</p>
-                        <div class="item-meta">
-                            <span class="item-price">20,000</span>
-                            <span class="badge badge-category">Bánh ngọt</span>
-                        </div>
-                        <div class="item-tags">
-                            <span class="badge badge-status">Đang bán</span>
-                            <span class="item-note">Sữa</span>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="item-card">
-                    <div class="item-image" style="background-image:url('https://images.unsplash.com/photo-1558021212-51b6ecfa0b68?auto=format&fit=crop&w=900&q=80');"></div>
-                    <div class="item-body">
-                        <p class="item-name">Bánh tiramisu</p>
-                        <div class="item-meta">
-                            <span class="item-price">45,000</span>
-                            <span class="badge badge-category">Bánh ngọt</span>
-                        </div>
-                        <div class="item-tags">
-                            <span class="badge badge-status">Đang bán</span>
-                            <span class="item-note">Sữa</span>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="item-card">
-                    <div class="item-image" style="background-image:url('https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=900&q=80');"></div>
-                    <div class="item-body">
-                        <p class="item-name">Cơm gà xối mỡ</p>
-                        <div class="item-meta">
-                            <span class="item-price">55,000</span>
-                            <span class="badge badge-category">Món chính</span>
-                        </div>
-                        <div class="item-tags">
-                            <span class="badge badge-status">Đang bán</span>
-                            <span class="item-note">Sữa</span>
-                        </div>
-                    </div>
-                </article>
+            @endforeach
             </section>
 
             <footer class="pagination-row">
