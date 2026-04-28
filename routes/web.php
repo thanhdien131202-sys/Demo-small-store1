@@ -40,5 +40,10 @@ Route::get('/admin/promotion', function () {
 Route::get('/admin/tables', function () {
     return view('admin.tables');
 });
+
+Route::get('/admin/customers', function () {
+    return view('admin.customers');
+});
+
 //lọc menu theo category
 Route::get('/menu/{category_id}', [MenuController::class, 'filter'])->name('menu.filter');
